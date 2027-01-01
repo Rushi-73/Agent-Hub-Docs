@@ -20,3 +20,6 @@ dotnet list server/test/<AnyTestProject> package
 # 6. Commit the scaffolding (the gate fails on any uncommitted non-test change)
 git add .github .vscode eng .config .gitignore server/test
 git commit -m "Add test-coverage automation scaffolding"
+
+pwsh -NoProfile -File eng/coverage/coverage.ps1 -SaveBaseline
+pwsh -NoProfile -File eng/coverage/gate.ps1
