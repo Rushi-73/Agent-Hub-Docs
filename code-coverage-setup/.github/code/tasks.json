@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Coverage: baseline",
+      "type": "shell",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-File", "eng/coverage/coverage.ps1", "-SaveBaseline"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Coverage: gate",
+      "type": "shell",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-File", "eng/coverage/gate.ps1"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Coverage: open report",
+      "type": "shell",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-Command", "Invoke-Item artifacts/coverage/merged/index.html"],
+      "problemMatcher": []
+    }
+  ]
+}

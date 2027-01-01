@@ -1,0 +1,11 @@
+{
+  // Commands the agent may run without asking each time
+  "chat.tools.terminal.autoApprove": {
+    "/^pwsh -NoProfile -File eng\\/coverage\\/(coverage|gate|run-tests|revert-tests)\\.ps1\\b/": true,
+    "/^dotnet (build|test)\\b/": true,
+    "/^git (status|diff|log|rev-parse|ls-files)\\b/": true,
+    "/^git switch -c tests\\/auto-coverage-/": true
+  },
+  // Long sessions need more steps before Copilot asks "continue?"
+  "chat.agent.maxRequests": 150
+}

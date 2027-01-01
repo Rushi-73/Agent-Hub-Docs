@@ -1,0 +1,6 @@
+# One wildcard pattern per line, relative to repo root.
+# Classes in matching files get 2x priority in targets.json.
+# Examples (uncomment and adjust):
+# server/*/Billing/*
+# server/*/Payments/*
+# server/*/Pricing/*
